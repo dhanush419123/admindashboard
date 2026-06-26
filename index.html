@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Admin - Modern Dashboard UI</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Skeleton Loading Screen Overlay -->
+    <div id="skeletonScreen" class="skeleton-screen">
+        <div class="skeleton-sidebar">
+            <div class="skeleton-item" style="width: 140px; height: 40px; margin-bottom: 20px;"></div>
+            <div class="skeleton-item" style="width: 100%; height: 35px; border-radius: 10px;"></div>
+            <div class="skeleton-item" style="width: 100%; height: 35px; border-radius: 10px;"></div>
+            <div class="skeleton-item" style="width: 100%; height: 35px; border-radius: 10px;"></div>
+            <div class="skeleton-item" style="width: 100%; height: 35px; border-radius: 10px;"></div>
+            <div class="skeleton-item" style="width: 100%; height: 35px; border-radius: 10px;"></div>
+            <div class="skeleton-item" style="width: 100%; height: 35px; border-radius: 10px;"></div>
+            <div class="skeleton-item" style="width: 100%; height: 35px; border-radius: 10px; margin-top: auto;"></div>
+        </div>
+        <div class="skeleton-main">
+            <div class="skeleton-navbar">
+                <div class="skeleton-item" style="width: 200px; height: 35px;"></div>
+                <div class="d-flex gap-3">
+                    <div class="skeleton-item" style="width: 120px; height: 38px; border-radius: 10px;"></div>
+                    <div class="skeleton-item" style="width: 38px; height: 38px; border-radius: 10px;"></div>
+                    <div class="skeleton-item" style="width: 38px; height: 38px; border-radius: 10px;"></div>
+                    <div class="skeleton-item" style="width: 120px; height: 38px; border-radius: 20px;"></div>
+                </div>
+            </div>
+            <div class="skeleton-body">
+                <div class="row g-4">
+                    <div class="col-md-3"><div class="skeleton-item" style="height: 120px; border-radius: 16px;"></div></div>
+                    <div class="col-md-3"><div class="skeleton-item" style="height: 120px; border-radius: 16px;"></div></div>
+                    <div class="col-md-3"><div class="skeleton-item" style="height: 120px; border-radius: 16px;"></div></div>
+                    <div class="col-md-3"><div class="skeleton-item" style="height: 120px; border-radius: 16px;"></div></div>
+                </div>
+                <div class="row g-4 mt-1">
+                    <div class="col-lg-8"><div class="skeleton-item" style="height: 380px; border-radius: 16px;"></div></div>
+                    <div class="col-lg-4"><div class="skeleton-item" style="height: 380px; border-radius: 16px;"></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main App Container -->
+    <div class="app-container">
+        <!-- Mobile Sidebar Overlay -->
+        <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+        <!-- Sidebar Navigation -->
+        <aside id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <div class="sidebar-logo-icon">
+                        <i class="bi bi-lightning-fill"></i>
+                    </div>
+                    <div class="sidebar-logo-text">
+                        <span class="sidebar-logo-title">Nexus</span>
+                        <span class="sidebar-logo-subtitle">Admin Panel</span>
+                    </div>
+                </div>
+                <button id="sidebarToggle" class="sidebar-toggle-btn">
+                    <i class="bi bi-list-columns"></i>
+                </button>
+            </div>
+
+            <nav class="sidebar-menu">
+                <span class="sidebar-menu-title">Main Menu</span>
+                <div class="sidebar-menu-item">
+                    <a href="#" class="sidebar-menu-link active">
+                        <i class="bi bi-grid-fill"></i>
+                        <span>Dashboard</span>
+                        <span class="badge badge-red badge-purple">New</span>
+                    </a>
+                </div>
+                <div class="sidebar-menu-item">
+                    <a href="#" class="sidebar-menu-link">
+                        <i class="bi bi-graph-up"></i>
+                        <span>Analytics</span>
+                    </a>
+                </div>
+                <div class="sidebar-menu-item">
+                    <a href="#" class="sidebar-menu-link">
+                        <i class="bi bi-people-fill"></i>
+                        <span>Users</span>
+                        <span class="badge badge-glass">2.4k</span>
+                    </a>
+                </div>
+                <div class="sidebar-menu-item">
+                    <a href="#" class="sidebar-menu-link">
+                        <i class="bi bi-cart-fill"></i>
+                        <span>E-commerce</span>
+                    </a>
+                </div>
+
+                <span class="sidebar-menu-title">Management</span>
+                <div class="sidebar-menu-item">
+                    <a href="#" class="sidebar-menu-link">
+                        <i class="bi bi-box-seam-fill"></i>
+                        <span>Inventory</span>
+                        <span class="badge badge-glass">847</span>
+                    </a>
+                </div>
+                <div class="sidebar-menu-item">
+                    <a href="#" class="sidebar-menu-link">
+                        <i class="bi bi-wallet2"></i>
+                        <span>Transactions</span>
+                    </a>
+                </div>
+                <div class="sidebar-menu-item">
+                    <a href="#" class="sidebar-menu-link">
+                        <i class="bi bi-chat-dots-fill"></i>
+                        <span>Messages</span>
+                        <span class="badge badge-red">12</span>
+                    </a>
+                </div>
+
+                <span class="sidebar-menu-title">Utilities</span>
+                <div class="sidebar-menu-item">
+                    <a href="#" class="sidebar-menu-link">
+                        <i class="bi bi-calendar3-event-fill"></i>
+                        <span>Calendar</span>
+                    </a>
+                </div>
+                <div class="sidebar-menu-item">
+                    <a href="#" class="sidebar-menu-link">
+                        <i class="bi bi-file-earmark-bar-graph-fill"></i>
+                        <span>Reports</span>
+                    </a>
+                </div>
+                <div class="sidebar-menu-item">
+                    <a href="#" class="sidebar-menu-link">
+                        <i class="bi bi-gear-fill"></i>
+                        <span>Settings</span>
+                    </a>
+                </div>
+            </nav>
+
+            <!-- User Panel at Bottom -->
+            <div class="sidebar-user">
+                <div class="user-card">
+                    <div class="user-avatar-wrapper">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=120&auto=format&fit=crop" alt="User Avatar" class="user-avatar">
+                        <div class="user-status-dot"></div>
+                    </div>
+                    <div class="user-info">
+                        <span class="user-name">Alex Johnson</span>
+                        <span class="user-role">Administrator</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Navbar -->
+            <header class="top-navbar">
+                <div class="navbar-left">
+                    <button id="mobileSidebarToggle" class="navbar-toggle-btn">
+                        <i class="bi bi-list"></i>
+                    </button>
+                    <div class="navbar-title-wrapper">
+                        <h1 class="navbar-title">Dashboard</h1>
+                        <span class="navbar-subtitle">Welcome back, Alex! Here's what's happening today.</span>
+                    </div>
+                </div>
+
+                <!-- Search box -->
+                <div class="navbar-search">
+                    <i class="bi bi-search search-icon"></i>
+                    <input type="text" id="dashboardSearch" class="navbar-search-input" placeholder="Search anything...">
+                    <i class="bi bi-sliders filter-icon" title="Filters"></i>
+                </div>
+
+                <div class="navbar-right">
+                    <!-- Action button -->
+                    <button id="newActionButton" class="btn-new-action">
+                        <i class="bi bi-plus-lg"></i>
+                        <span>New</span>
+                    </button>
+
+                    <!-- Theme Toggle -->
+                    <button id="themeToggleBtn" class="navbar-icon-btn" title="Toggle Theme">
+                        <i class="bi bi-sun"></i>
+                    </button>
+
+                    <!-- Notifications -->
+                    <button class="navbar-icon-btn" title="Notifications">
+                        <i class="bi bi-bell"></i>
+                        <span class="notification-badge"></span>
+                    </button>
+
+                    <!-- User profile shortcut -->
+                    <div class="navbar-profile">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=120&auto=format&fit=crop" alt="Alex Profile" class="profile-avatar">
+                        <div class="profile-info">
+                            <span class="profile-name">Alex Johnson</span>
+                            <span class="profile-role">Administrator</span>
+                        </div>
+                        <i class="bi bi-chevron-down profile-chevron"></i>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content Body -->
+            <div class="content-body">
+                <!-- Metrics Row -->
+                <div class="row g-4 metrics-grid">
+                    <!-- Total Revenue Card -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="metric-card">
+                            <div class="metric-card-header">
+                                <span class="metric-card-title">Total Revenue</span>
+                                <div class="metric-card-icon blue">
+                                    <i class="bi bi-currency-dollar"></i>
+                                </div>
+                            </div>
+                            <div class="metric-card-value" id="valRevenue">$124,563</div>
+                            <div class="metric-card-trend up">
+                                <i class="bi bi-arrow-up-right"></i>
+                                <span>+12.5%</span>
+                                <span class="metric-card-trend-text">vs last month</span>
+                            </div>
+                            <div class="metric-card-border-line blue"></div>
+                        </div>
+                    </div>
+                    <!-- Active Users Card -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="metric-card">
+                            <div class="metric-card-header">
+                                <span class="metric-card-title">Active Users</span>
+                                <div class="metric-card-icon purple">
+                                    <i class="bi bi-people-fill"></i>
+                                </div>
+                            </div>
+                            <div class="metric-card-value" id="valUsers">8,549</div>
+                            <div class="metric-card-trend up">
+                                <i class="bi bi-arrow-up-right"></i>
+                                <span>+8.2%</span>
+                                <span class="metric-card-trend-text">vs last month</span>
+                            </div>
+                            <div class="metric-card-border-line purple"></div>
+                        </div>
+                    </div>
+                    <!-- Total Orders Card -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="metric-card">
+                            <div class="metric-card-header">
+                                <span class="metric-card-title">Total Orders</span>
+                                <div class="metric-card-icon purple" style="color:#d946ef; background-color:rgba(217, 70, 239, 0.15)">
+                                    <i class="bi bi-cart-fill"></i>
+                                </div>
+                            </div>
+                            <div class="metric-card-value" id="valOrders">2,847</div>
+                            <div class="metric-card-trend up">
+                                <i class="bi bi-arrow-up-right"></i>
+                                <span>+15.3%</span>
+                                <span class="metric-card-trend-text">vs last month</span>
+                            </div>
+                            <div class="metric-card-border-line purple" style="background-color:#d946ef"></div>
+                        </div>
+                    </div>
+                    <!-- Page Views Card -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="metric-card">
+                            <div class="metric-card-header">
+                                <span class="metric-card-title">Page Views</span>
+                                <div class="metric-card-icon orange">
+                                    <i class="bi bi-eye-fill"></i>
+                                </div>
+                            </div>
+                            <div class="metric-card-value" id="valViews">45,892</div>
+                            <div class="metric-card-trend down">
+                                <i class="bi bi-arrow-down-left"></i>
+                                <span>-2.1%</span>
+                                <span class="metric-card-trend-text">vs last month</span>
+                            </div>
+                            <div class="metric-card-border-line orange"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Section -->
+                <div class="row g-4 charts-grid">
+                    <!-- Left: Revenue Overview (Bar Chart) -->
+                    <div class="col-12 col-lg-8">
+                        <div class="chart-card">
+                            <div class="chart-card-header">
+                                <div class="chart-card-title-wrapper">
+                                    <h3 class="chart-card-title">Revenue Overview</h3>
+                                    <span class="chart-card-subtitle">Monthly revenue and expenses</span>
+                                </div>
+                                <div class="d-flex align-items-center gap-3">
+                                    <!-- Legend custom items -->
+                                    <div class="chart-legend-custom d-none d-sm-flex">
+                                        <div class="legend-item-custom">
+                                            <span class="legend-dot-custom" style="background: #6c5dd3;"></span>
+                                            <span>Revenue</span>
+                                        </div>
+                                        <div class="legend-item-custom">
+                                            <span class="legend-dot-custom" style="background: #3b82f6;"></span>
+                                            <span>Expenses</span>
+                                        </div>
+                                    </div>
+                                    <div class="chart-filters">
+                                        <button class="chart-filter-btn active" data-range="monthly">Monthly</button>
+                                        <button class="chart-filter-btn" data-range="weekly">Weekly</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="chart-container-wrapper">
+                                <canvas id="revenueChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Right: Sales by Category (Doughnut Chart) -->
+                    <div class="col-12 col-lg-4">
+                        <div class="chart-card">
+                            <div class="chart-card-header">
+                                <div class="chart-card-title-wrapper">
+                                    <h3 class="chart-card-title">Sales by Category</h3>
+                                    <span class="chart-card-subtitle">Product distribution</span>
+                                </div>
+                            </div>
+                            <div class="chart-container-wrapper" style="height: 180px;">
+                                <canvas id="categoryChart"></canvas>
+                            </div>
+                            <div class="category-legend-list">
+                                <div class="category-legend-item">
+                                    <div class="category-label-wrapper">
+                                        <span class="category-label-dot" style="background-color: var(--accent-blue);"></span>
+                                        <span>Electronics</span>
+                                    </div>
+                                    <span class="category-value" id="valCat1">45%</span>
+                                </div>
+                                <div class="category-legend-item">
+                                    <div class="category-label-wrapper">
+                                        <span class="category-label-dot" style="background-color: var(--accent-purple);"></span>
+                                        <span>Clothing</span>
+                                    </div>
+                                    <span class="category-value" id="valCat2">30%</span>
+                                </div>
+                                <div class="category-legend-item">
+                                    <div class="category-label-wrapper">
+                                        <span class="category-label-dot" style="background-color: var(--accent-green);"></span>
+                                        <span>Books</span>
+                                    </div>
+                                    <span class="category-value" id="valCat3">15%</span>
+                                </div>
+                                <div class="category-legend-item">
+                                    <div class="category-label-wrapper">
+                                        <span class="category-label-dot" style="background-color: var(--accent-orange);"></span>
+                                        <span>Other</span>
+                                    </div>
+                                    <span class="category-value" id="valCat4">10%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lower Grid (Recent Orders & Activity Feed) -->
+                <div class="row g-4 bottom-grid">
+                    <!-- Left: Recent Orders Table -->
+                    <div class="col-12 col-lg-8">
+                        <div class="table-card">
+                            <div class="table-card-header">
+                                <div class="chart-card-title-wrapper">
+                                    <h3 class="table-title">Recent Orders</h3>
+                                    <span class="table-subtitle">Latest customer transactions</span>
+                                </div>
+                                <button class="btn-view-all" id="btnViewAllOrders">View all</button>
+                            </div>
+                            <div class="table-responsive-wrapper">
+                                <table class="custom-table" id="ordersTable">
+                                    <thead>
+                                        <tr>
+                                            <th>Order ID</th>
+                                            <th>Customer</th>
+                                            <th>Product</th>
+                                            <th>Amount</th>
+                                            <th>Status</th>
+                                            <th>Date</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- Loaded dynamically in app.js -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Right: Activity Feed Timeline -->
+                    <div class="col-12 col-lg-4">
+                        <div class="table-card">
+                            <div class="table-card-header">
+                                <div class="chart-card-title-wrapper">
+                                    <h3 class="table-title">Activity Feed</h3>
+                                    <span class="table-subtitle">Recent system activities</span>
+                                </div>
+                            </div>
+                            <ul class="activity-list" id="activityFeedList">
+                                <!-- Loaded dynamically in app.js -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <span class="footer-text">© 2026 Nexus Admin Dashboard UI. Designed for excellence.</span>
+                <div class="footer-status">
+                    <span class="status-dot"></span>
+                    <span>All systems operational</span>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Floating Back-to-Top Button -->
+    <button id="backToTopBtn" class="back-to-top" title="Back to Top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- ChartJS Library -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Main JS logic -->
+    <script src="app.js"></script>
+</body>
+</html>
